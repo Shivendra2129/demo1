@@ -5,7 +5,8 @@ const mongoose = require('mongoose');
 app.use(express.json());
 app.use(cors());
 
-mongoose.connect('mongodb+srv://shivendrapagadala_db_user:QPalZM@123@cluster0.iyz6rhj.mongodb.net/todo?retryWrites=true&w=majority&appName=Cluster0')
+mongoose.connect("mongodb+srv://shivendrapagadala_db_user:qpalzm123@cluster0.iyz6rhj.mongodb.net/mydb?retryWrites=true&w=majority&appName=Cluster0")
+
 .then(() => console.log('MongoDB connected'))
 .catch(err => console.log(err));
 
